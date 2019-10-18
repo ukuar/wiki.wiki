@@ -1,0 +1,1 @@
+This section will help you to get a new University club up and running
