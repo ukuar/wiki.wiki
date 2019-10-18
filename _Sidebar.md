@@ -3,3 +3,4 @@
     * [Setting up a Website](https://github.com/ukuar/wiki/wiki/Setting-up-a-Website)
   * [Activities](https://github.com/ukuar/wiki/wiki/Activities)
     * [Off-Air Contest](https://github.com/ukuar/wiki/wiki/Activities%3A-Off-Air-Contest)
+    * [Tape Measure Yagi](https://github.com/ukuar/wiki/wiki/Activities:-Tape-Measure-Yagi)
