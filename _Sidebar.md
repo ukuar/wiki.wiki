@@ -1,0 +1,5 @@
+  * [Home](https://github.com/ukuar/wiki/wiki/Home)
+  * [Getting Started](https://github.com/ukuar/wiki/wiki/Getting-Started)
+    * [Setting up a Website](https://github.com/ukuar/wiki/wiki/Setting-up-a-Website)
+  * [Activities](https://github.com/ukuar/wiki/wiki/Activities)
+    * [Tutorial mode](https://github.com/ukuar/wiki/wiki/Activities%3A-Off-Air-Contest)
