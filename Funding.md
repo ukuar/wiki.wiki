@@ -1,5 +1,3 @@
-[wip] 
-
 # [RCF](https://commsfoundation.org/policies/rcf-grant-making-policy/)
 The RCF have been a vital source of funding for some university clubs. In order to make an application, read through their [grant making policy](a vital source of funding for our club at Swansea), and send a proposal through their [contact page](https://commsfoundation.org/contact-the-rcf/)
 
