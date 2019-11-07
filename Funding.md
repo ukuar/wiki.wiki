@@ -12,3 +12,6 @@ The RSGB legacy fund consists of a pot of around £180,00 that exists to encoura
 # Lottery Fund
 * ### [Awards for All Wales](https://www.caerphilly.gov.uk/Services/Benefits-and-grants/Grants-for-Communities/Awards-of-All-Wales)
 This National Lottery fund has in the past funded radio clubs that run events in the local community.
+
+# [UKSEDS](https://ukseds.org/)
+For space related projects, check out [UKSEDS](https://ukseds.org/)
