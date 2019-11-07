@@ -1,9 +1,13 @@
 [wip] 
 
-# RCF
+# [RCF](https://commsfoundation.org/policies/rcf-grant-making-policy/)
+The RCF have been a vital source of funding for some university clubs. In order to make an application, read through their [grant making policy](a vital source of funding for our club at Swansea), and send a proposal through their [contact page](https://commsfoundation.org/contact-the-rcf/)
 
 # Student's Union
+Most universities have Student Unions, and these can be a great source of funding. To apply, look for an application form on your Student Union's website
 
 # RSGB Legacy Fund
 
 # Lottery Fund
+* ### [Awards for All Wales](https://www.caerphilly.gov.uk/Services/Benefits-and-grants/Grants-for-Communities/Awards-of-All-Wales)
+This National Lottery fund has in the past funded radio clubs that run events in the local community.
