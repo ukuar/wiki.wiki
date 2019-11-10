@@ -1,0 +1,1 @@
+Training is an important part of running a University club. This section will contain our thoughts and experiences around training University students for the Amateur Radio licences
